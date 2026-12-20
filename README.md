@@ -1,25 +1,23 @@
-# 🎈 Blank app template
+# ⚖️ Police Violence Analysis
 
-A simple Streamlit app template for you to modify!
+Tableau de bord Streamlit qui analyse et visualise des données sur les
+décès de citoyens et de policiers aux États-Unis.
 
-[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://blank-app-template.streamlit.app/)
+## Dépendances
 
-### How to run it on your own machine
+Voir `requirements.txt`.
 
-Prerequisite: install `uv` if you don't already have it.
+## Lancer en local
 
 ```
-$ curl -LsSf https://astral.sh/uv/install.sh | sh
+pip install -r requirements.txt
+streamlit run streamlit_app.py
 ```
 
-1. Sync the dependencies
+Application en ligne : https://police-violence-analysis.streamlit.app
 
-   ```
-   $ uv sync
-   ```
+## Déploiement
 
-2. Run the app
-
-   ```
-   $ uv run streamlit run streamlit_app.py
-   ```
+Sur Streamlit Community Cloud, collez le contenu de `streamlit_app.py`
+dans `streamlit_app.py` et le contenu de `requirements.txt` dans
+`requirements.txt`.
